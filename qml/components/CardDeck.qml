@@ -369,8 +369,10 @@ Item {
                 CardLinksMenu {
                     releasesUrl: card.releasesLink
                     repositoryUrl: card.repoLink
+                    storeUrl: card.storeLink
                     onReleasesRequested: card.openReleases()
                     onRepositoryRequested: card.openRepository()
+                    onStoreRequested: card.openStore()
                 }
             }
         }

@@ -200,6 +200,11 @@
         <translation>Repositorio</translation>
     </message>
     <message>
+        <location filename="../qml/components/Labels.qml" line="83" />
+        <source>Application page</source>
+        <translation>Sovellussivu</translation>
+    </message>
+    <message>
         <location filename="../qml/components/Labels.qml" line="73" />
         <source>Packages</source>
         <translation>Paketit</translation>

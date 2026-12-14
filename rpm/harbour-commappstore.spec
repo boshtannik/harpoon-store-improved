@@ -1,7 +1,7 @@
 Name:       harbour-commappstore
 Summary:    Community app catalog for Sailfish OS
 Version:    1.1.0
-Release:    2
+Release:    4
 Group:      Qt/Qt
 License:    MIT
 Source0:    %{name}-%{version}.tar.bz2

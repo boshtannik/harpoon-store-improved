@@ -40,6 +40,9 @@ Column {
     readonly property string installLink: info.harpoon_link || ""
     readonly property string releasesLink: info.releases_url || ""
     readonly property string repoLink: info.repo_url || ""
+    readonly property string storeLink: (info.id !== undefined && info.id !== null)
+                                        ? "https://harpoon-store.manisak.com/app/" + info.id
+                                        : ""
     readonly property bool canInstall: installLink.length > 0
     readonly property bool needsPackage: detailLoaded
                                              && info.source === "RpmMdRepo"
@@ -104,6 +107,11 @@ Column {
 
     function openRepository() {
         openExternal(repoLink, Labels.linkError())
+    }
+
+    // Opens the catalog page for this app on the Harpoon Store website.
+    function openStore() {
+        openExternal(storeLink, Labels.linkError())
     }
 
     function hasText(value) {

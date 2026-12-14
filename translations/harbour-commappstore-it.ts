@@ -200,6 +200,11 @@
         <translation>Repository</translation>
     </message>
     <message>
+        <location filename="../qml/components/Labels.qml" line="83" />
+        <source>Application page</source>
+        <translation>Pagina dell'app</translation>
+    </message>
+    <message>
         <location filename="../qml/components/Labels.qml" line="73" />
         <source>Packages</source>
         <translation>Pacchetti</translation>

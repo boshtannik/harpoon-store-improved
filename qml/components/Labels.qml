@@ -80,6 +80,7 @@ QtObject {
     function screenshotUnavailable() { return qsTr("Screenshot unavailable") }
     function releases() { return qsTr("Releases") }
     function repository() { return qsTr("Repository") }
+    function applicationPage() { return qsTr("Application page") }
     function packages() { return qsTr("Packages") }
     function packagesHint() {
         return qsTr("Release or package links from the catalog. Installing through Harpoon is recommended.")
