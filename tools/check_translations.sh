@@ -13,10 +13,10 @@ if [ "${1:-}" = "--strict" ]; then
 fi
 
 dir=translations
-ref=$(grep -c '<message>' "$dir/harbour-commappstore-en.ts" || true)
+ref=$(grep -c '<message>' "$dir/harbour-harpoonstore-improved-en.ts" || true)
 bad=0
 
-for ts in "$dir"/harbour-commappstore-*.ts; do
+for ts in "$dir"/harbour-harpoonstore-improved-*.ts; do
   n=$(grep -c '<message>' "$ts" || true)
   u=$(grep -c 'type="unfinished"' "$ts" || true)
   qm=${ts%.ts}.qm

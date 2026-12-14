@@ -1,6 +1,6 @@
-//! `harbour-commappstore` — native client for the Harpoon Store catalog.
+//! `harbour-harpoonstore-improved` — native client for the Harpoon Store.
 //!
-//! The catalog model lives in `commappstore-core`; this crate only owns the QML
+//! The catalog model lives in `harpoonstore-core`; this crate only owns the QML
 //! bridge. Networking is done by QML so the system TLS stack and Qt image cache
 //! are used automatically.
 
@@ -14,10 +14,10 @@ use sailors::sailfishapp::QmlApp;
 
 use bridge::app::AppBridge;
 
-/// The single QML entry point (`/usr/share/harbour-commappstore/qml`).
-const MAIN_QML: &str = "qml/harbour-commappstore.qml";
+/// The single QML entry point (`/usr/share/harbour-harpoonstore-improved/qml`).
+const MAIN_QML: &str = "qml/harbour-harpoonstore-improved.qml";
 /// Application name: selects the data directory and the argv[0] identity.
-const APP_NAME: &str = "harbour-commappstore";
+const APP_NAME: &str = "harbour-harpoonstore-improved";
 
 // libhybris keeps Android (bionic) TLS slots right after the thread pointer.
 // On aarch64 glibc puts the executable's own TLS block (Rust std's
@@ -52,7 +52,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     std::hint::black_box(unsafe { hybris_tls_anchor_addr() });
 
     qml_register_type::<AppBridge>(
-        CStr::from_bytes_with_nul(b"HarbourCommappstore\0")?,
+        CStr::from_bytes_with_nul(b"HarbourHarpoonstoreImproved\0")?,
         1,
         0,
         CStr::from_bytes_with_nul(b"AppBridge\0")?,
@@ -61,7 +61,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let bridge_pinned = unsafe { QObjectPinned::new(&bridge) };
 
     let mut app = QmlApp::application(APP_NAME.to_string());
-    // Native Qt i18n: load harbour-commappstore-<locale>.qm from the
+    // Native Qt i18n: load harbour-harpoonstore-improved-<locale>.qm from the
     // `translations` directory next to the QML files.
     if app.install_default_translator().is_err() {
         log::warn!("no translation catalog found for the current locale");

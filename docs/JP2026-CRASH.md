@@ -62,7 +62,7 @@ Sailjail, dconf, QML or network access.
   leave this std TLS block in place and would not fix the crash. That plan was
   abandoned and the vendored `qmetaobject` edits were reverted.
 - The applied fix is from issue **#2** (`defecador`,
-  `https://github.com/boshtannik/harbour-commappstore/issues/2`): a
+  `https://github.com/boshtannik/harpoon-store-improved/issues/2`): a
   `.tbss` anchor with `.p2align 8` (256-byte alignment) and `.zero 8`, plus a
   `:tprel_hi12:`/`:tprel_lo12_nc:` address function referenced from `main`
   through `std::hint::black_box` so `--gc-sections` keeps it. This pushes the
@@ -88,12 +88,12 @@ message, a Mali `large_page_conf` kernel-parameter message, and the Sailfish
 `[MEMPROF]` line. They also appear on devices/commands where startup gets
 further, so none of them is proven to be the cause.
 
-Current shipped sandbox configuration (`harbour-commappstore.desktop`):
+Current shipped sandbox configuration (`harbour-harpoonstore-improved.desktop`):
 
 ```ini
 [X-Sailjail]
 OrganizationName=io.github.boshtannik
-ApplicationName=commappstore
+ApplicationName=harpoonstoreimproved
 Permissions=Internet
 ```
 
@@ -231,7 +231,7 @@ about five seconds.
 
 - The app's only persistent filesystem write is dconf, through
   `Nemo.Configuration` in `qml/components/Hints.qml`
-  (`/apps/harbour-commappstore/cardHintShows`). There are no other file writes
+  (`/apps/harbour-harpoonstore-improved/cardHintShows`). There are no other file writes
   in `src/`, `core/` or `qml/`.
 - Writing `~/.config/dconf/user` is **normal, not a sandbox violation**:
   Sailjail's `Base.permission` explicitly creates and whitelists
@@ -285,16 +285,16 @@ Checked while looking for an app-side trigger:
   `core/src/lib.rs` contain no `std::fs`, `File`, `QFile`, `QSettings`, SQLite
   or cache access. The `std::fs` hits under `vendor/` are build scripts and
   proc-macro code that run at compile time, not in the shipped binary.
-- The only runtime reads are Qt loading `qml/harbour-commappstore.qml`, the QML
+- The only runtime reads are Qt loading `qml/harbour-harpoonstore-improved.qml`, the QML
   files it imports, and the optional translation `.qm` files. Both directories
-  are under `/usr/share/harbour-commappstore`, which Sailjail whitelists from
+  are under `/usr/share/harbour-harpoonstore-improved`, which Sailjail whitelists from
   the desktop-file name (`--whitelist=/usr/share/%s` with
-  `harbour-commappstore`, from `sailjailclient.c`). If the main QML file were
+  `harbour-harpoonstore-improved`, from `sailjailclient.c`). If the main QML file were
   hidden, Qt would print a "failed to load component" / "No such file" error,
   not segfault.
 - The only persistent write is the lazy dconf value described above.
 - The one external action at launch is `Component.onCompleted:
-  Store.loadCatalog(false)` in `qml/harbour-commappstore.qml`. It starts an
+  Store.loadCatalog(false)` in `qml/harbour-harpoonstore-improved.qml`. It starts an
   HTTPS request through Qt's `XMLHttpRequest`; `Permissions=Internet` is
   granted.
 - The binary bundles no native libraries. `DT_NEEDED` is only `libstdc++`,

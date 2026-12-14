@@ -1,5 +1,5 @@
 #!/bin/sh
-# Build harbour-commappstore (RPM) via mb2 in the sailo-rs Docker image
+# Build harbour-harpoonstore-improved (RPM) via mb2 in the sailo-rs Docker image
 # (Rust + Sailfish OS SDK, aarch64).
 #
 # Usage:
@@ -8,8 +8,8 @@
 set -e
 
 PROJ="$(cd "$(dirname "$0")" && pwd)"
-OUT="$HOME/.cache/harbour-commappstore-sailfish/out"
-CACHE="$HOME/.cache/harbour-commappstore-sailfish/cache"
+OUT="$HOME/.cache/harbour-harpoonstore-improved-sailfish/out"
+CACHE="$HOME/.cache/harbour-harpoonstore-improved-sailfish/cache"
 IMAGE=registry.gitlab.com/whisperfish/sailo-rs/rust-aarch64-5.0.0.43:latest
 
 MODE=debug
@@ -17,7 +17,7 @@ for arg in "$@"; do
     case "$arg" in
         --release) MODE=release ;;
         -h|--help)
-            echo "Build harbour-commappstore (RPM)."
+            echo "Build harbour-harpoonstore-improved (RPM)."
             echo "  ./mbuild.sh            — debug (default, fast)."
             echo "  ./mbuild.sh --release  — fully optimized."
             exit 0 ;;
@@ -32,8 +32,8 @@ command -v docker >/dev/null 2>&1 || {
 }
 
 for size in 86x86 108x108 128x128 172x172; do
-    test -f "$PROJ/icons/$size/harbour-commappstore.png" || {
-        echo "missing icons/$size/harbour-commappstore.png — run: python3 tools/gen-icon.py" >&2
+    test -f "$PROJ/icons/$size/harbour-harpoonstore-improved.png" || {
+        echo "missing icons/$size/harbour-harpoonstore-improved.png — run: python3 tools/gen-icon.py" >&2
         exit 1
     }
 done
@@ -47,7 +47,7 @@ chmod 777 "$OUT"
 rm -f "$OUT"/*.rpm
 
 # Bump Release so the phone sees each build as an update.
-SPEC="$PROJ/rpm/harbour-commappstore.spec"
+SPEC="$PROJ/rpm/harbour-harpoonstore-improved.spec"
 REL="$(sed -n 's/^Release:[[:space:]]*\([0-9][0-9]*\).*/\1/p' "$SPEC")"
 sed -i "s/^Release:.*/Release:    $((REL + 1))/" "$SPEC"
 echo "release: $REL -> $((REL + 1))"
@@ -64,15 +64,15 @@ docker run --rm \
   "$IMAGE" bash -lc '
   set -e
   echo "MBUILD_MODE=$MBUILD_MODE"
-  rm -rf ~/commappstore-build
-  mkdir -p ~/commappstore-build
+  rm -rf ~/harpoonstore-improved-build
+  mkdir -p ~/harpoonstore-improved-build
   cd /src
   tar -cf - \
     --exclude=./.git \
     --exclude=./target \
     --exclude=./core/target \
-    . | tar -xf - -C ~/commappstore-build
-  cd ~/commappstore-build
+    . | tar -xf - -C ~/harpoonstore-improved-build
+  cd ~/harpoonstore-improved-build
   mb2 -n -t SailfishOS-5.0.0.43-aarch64 --no-snapshot=force build
   echo "=== RPM ($MBUILD_MODE) ==="
   ls -l RPMS/*.rpm

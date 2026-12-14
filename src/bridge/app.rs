@@ -1,4 +1,4 @@
-//! Rust ↔ QML bridge for the community catalog.
+//! Rust ↔ QML bridge for the Harpoon Store client.
 //!
 //! QML owns networking (`XMLHttpRequest`) and images. This bridge owns the
 //! catalog model, validation, sorting, filtering and release links. Everything
@@ -6,7 +6,7 @@
 
 use std::time::{SystemTime, UNIX_EPOCH};
 
-use commappstore_core::{self as core, Catalog, Sort};
+use harpoonstore_core::{self as core, Catalog, Sort};
 use qmetaobject::*;
 
 #[derive(QObject)]
@@ -209,5 +209,5 @@ fn now_secs() -> i64 {
 }
 
 fn build_version() -> &'static str {
-    option_env!("COMMAPPSTORE_BUILD_VERSION").unwrap_or(env!("CARGO_PKG_VERSION"))
+    option_env!("HARPOONSTORE_BUILD_VERSION").unwrap_or(env!("CARGO_PKG_VERSION"))
 }

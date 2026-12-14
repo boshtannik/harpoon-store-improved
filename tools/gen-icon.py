@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Launcher icons for «Community Apps».
+"""Launcher icons for «Harpoon Store Improved».
 
 The Sailfish leaf outline is shared with the other harbour-* apps; the glyph
-is a download arrow entering an open tray: install from the community catalog.
+is a download arrow entering an open tray: install from Harpoon Store.
 
 The background is a diagonal gradient picked from PALETTES by seed, so a seed
 always produces the same icon. --drafts writes ten launcher variants (icons
@@ -153,7 +153,7 @@ def render(size: int, palette) -> Image.Image:
 
 def write_final(palette) -> None:
     for size in SIZES:
-        target = ROOT / "icons" / f"{size}x{size}" / "harbour-commappstore.png"
+        target = ROOT / "icons" / f"{size}x{size}" / "harbour-harpoonstore-improved.png"
         target.parent.mkdir(parents=True, exist_ok=True)
         render(size, palette).save(target)
         print(target)
@@ -168,7 +168,7 @@ def draft_desktop(icon_id: str, index: int, palette) -> str:
         f"Comment=Draft palette {palette[0]} → {palette[1]}\n"
         f"Comment[ru]=Вариант иконки: {palette[0]} → {palette[1]}\n"
         f"Icon={icon_id}\n"
-        "Exec=harbour-commappstore\n"
+        "Exec=harbour-harpoonstore-improved\n"
         "\n[X-Sailjail]\nSandboxing=Disabled\n"
     )
 
@@ -204,7 +204,7 @@ def contact_sheet(path: Path, entries) -> None:
 def write_drafts() -> None:
     entries = []
     for index, seed in enumerate(DRAFT_SEEDS, start=1):
-        icon_id = f"harbour-commappstore-draft{index}"
+        icon_id = f"harbour-harpoonstore-improved-draft{index}"
         palette = palette_for_seed(seed)
         folder = ROOT / "icon-drafts" / icon_id
 

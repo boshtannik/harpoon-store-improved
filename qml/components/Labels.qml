@@ -13,9 +13,9 @@ QtObject {
 
     // === Navigation and sections =========================================
 
-    function appTitle() { return qsTr("Community Apps") }
+    function appTitle() { return qsTr("Harpoon Store Improved") }
     function homeTagline() {
-        return qsTr("Discover community apps") + "\n"
+        return qsTr("Harpoon Store — community applications") + "\n"
              + qsTr("for your Sailfish OS")
     }
     function about() { return qsTr("About") }

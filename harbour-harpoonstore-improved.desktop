@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Harpoon Store Improved
+Comment=Client for the Harpoon Store
+Comment[ru]=Клиент Harpoon Store
+Icon=harbour-harpoonstore-improved
+Exec=harbour-harpoonstore-improved
+X-Nemo-Application-Type=silica-qt5
+
+[X-Sailjail]
+OrganizationName=io.github.boshtannik
+ApplicationName=harpoonstoreimproved
+Permissions=Internet

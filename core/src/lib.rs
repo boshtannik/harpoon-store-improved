@@ -1,4 +1,4 @@
-//! Catalog model for the Harpoon Store community app catalog.
+//! Catalog model for the Harpoon Store catalog.
 //!
 //! This crate deliberately has no Qt and no filesystem. QML fetches JSON with
 //! `XMLHttpRequest`; the bridge hands the raw text to the functions below and

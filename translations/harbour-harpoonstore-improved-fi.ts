@@ -4,129 +4,129 @@
     <name>Labels</name>
     <message>
         <location filename="../qml/components/Labels.qml" line="15" />
-        <source>Community Apps</source>
-        <translation>Community Apps</translation>
+        <source>Harpoon Store Improved</source>
+        <translation>Harpoon Store Improved</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="17" />
-        <source>Discover community apps</source>
-        <translation>Discover community apps</translation>
+        <source>Harpoon Store — community applications</source>
+        <translation>Harpoon Store — yhteisön sovellukset</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="18" />
         <source>for your Sailfish OS</source>
-        <translation>for your Sailfish OS</translation>
+        <translation>Sailfish OS -laitteellesi</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="16" />
         <location filename="../qml/components/Labels.qml" line="162" />
         <source>About</source>
-        <translation>About</translation>
+        <translation>Tietoja</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="17" />
         <source>Random explore</source>
-        <translation>Random explore</translation>
+        <translation>Satunnainen selailu</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="18" />
         <source>Search</source>
-        <translation>Search</translation>
+        <translation>Haku</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="19" />
         <source>Search apps</source>
-        <translation>Search apps</translation>
+        <translation>Hae sovelluksia</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="20" />
         <source>Refresh</source>
-        <translation>Refresh</translation>
+        <translation>Päivitä</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="21" />
         <source>Share</source>
-        <translation>Share</translation>
+        <translation>Jaa</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="22" />
         <source>Open repository</source>
-        <translation>Open repository</translation>
+        <translation>Avaa repositorio</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="23" />
         <source>Publish new app</source>
-        <translation>Publish new app</translation>
+        <translation>Julkaise uusi sovellus</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="24" />
         <source>Open website</source>
-        <translation>Open website</translation>
+        <translation>Avaa verkkosivusto</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="23" />
         <location filename="../qml/components/Labels.qml" line="24" />
         <source>All</source>
-        <translation>All</translation>
+        <translation>Kaikki</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="28" />
         <location filename="../qml/components/Labels.qml" line="37" />
         <location filename="../qml/components/Labels.qml" line="42" />
         <source>New</source>
-        <translation>New</translation>
+        <translation>Uudet</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="29" />
         <location filename="../qml/components/Labels.qml" line="38" />
         <source>Popular</source>
-        <translation>Popular</translation>
+        <translation>Suositut</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="30" />
         <location filename="../qml/components/Labels.qml" line="39" />
         <source>Featured</source>
-        <translation>Featured</translation>
+        <translation>Suositellut</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="36" />
         <source>Categories</source>
-        <translation>Categories</translation>
+        <translation>Luokat</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="40" />
         <source>By name</source>
-        <translation>By name</translation>
+        <translation>Nimen mukaan</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="49" />
         <source>General</source>
-        <translation>General</translation>
+        <translation>Yleiset</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="50" />
         <source>Education</source>
-        <translation>Education</translation>
+        <translation>Koulutus</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="51" />
         <source>Entertainment</source>
-        <translation>Entertainment</translation>
+        <translation>Viihde</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="52" />
         <source>Games</source>
-        <translation>Games</translation>
+        <translation>Pelit</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="53" />
         <source>Graphics</source>
-        <translation>Graphics</translation>
+        <translation>Grafiikka</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="54" />
         <source>Maps</source>
-        <translation>Maps</translation>
+        <translation>Kartat</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="55" />
@@ -136,209 +136,209 @@
     <message>
         <location filename="../qml/components/Labels.qml" line="56" />
         <source>Network &amp; Communication</source>
-        <translation>Network &amp; Communication</translation>
+        <translation>Verkko ja viestintä</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="57" />
         <source>Office</source>
-        <translation>Office</translation>
+        <translation>Toimisto</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="58" />
         <source>Productivity</source>
-        <translation>Productivity</translation>
+        <translation>Tuottavuus</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="59" />
         <source>Science</source>
-        <translation>Science</translation>
+        <translation>Tiede</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="60" />
         <source>Utilities</source>
-        <translation>Utilities</translation>
+        <translation>Apuohjelmat</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="61" />
         <location filename="../qml/components/Labels.qml" line="63" />
         <source>Other</source>
-        <translation>Other</translation>
+        <translation>Muut</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="68" />
         <source>Install via Harpoon</source>
-        <translation>Install via Harpoon</translation>
+        <translation>Asenna Harpoonin kautta</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="70" />
         <source>Install</source>
-        <translation>Install</translation>
+        <translation>Asenna</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="69" />
         <source>Opens Harpoon with the repository pre-filled.</source>
-        <translation>Opens Harpoon with the repository pre-filled.</translation>
+        <translation>Avaa Harpoonin valmiiksi täytetyllä repositoriolla.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="70" />
         <source>Screenshots</source>
-        <translation>Screenshots</translation>
+        <translation>Kuvakaappaukset</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="71" />
         <source>Screenshot unavailable</source>
-        <translation>Screenshot unavailable</translation>
+        <translation>Kuvakaappausta ei saatavilla</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="71" />
         <source>Releases</source>
-        <translation>Releases</translation>
+        <translation>Julkaisut</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="72" />
         <source>Repository</source>
-        <translation>Repository</translation>
+        <translation>Repositorio</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="83" />
         <source>Application page</source>
-        <translation>Application page</translation>
+        <translation>Sovellussivu</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="73" />
         <source>Packages</source>
-        <translation>Packages</translation>
+        <translation>Paketit</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="75" />
         <source>Release or package links from the catalog. Installing through Harpoon is recommended.</source>
-        <translation>Release or package links from the catalog. Installing through Harpoon is recommended.</translation>
+        <translation>Julkaisu- ja pakettilinkit luettelosta. Asennus Harpoonin kautta on suositeltavaa.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="77" />
         <source>Comments</source>
-        <translation>Comments</translation>
+        <translation>Kommentit</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="78" />
         <source>No comments yet.</source>
-        <translation>No comments yet.</translation>
+        <translation>Ei vielä kommentteja.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="79" />
         <source>More from this developer</source>
-        <translation>More from this developer</translation>
+        <translation>Lisää tältä kehittäjältä</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="80" />
         <source>No description.</source>
-        <translation>No description.</translation>
+        <translation>Ei kuvausta.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="81" />
         <source>Show more</source>
-        <translation>Show more</translation>
+        <translation>Näytä lisää</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="82" />
         <source>Show less</source>
-        <translation>Show less</translation>
+        <translation>Näytä vähemmän</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="83" />
         <source>Version</source>
-        <translation>Version</translation>
+        <translation>Versio</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="84" />
         <source>Unknown</source>
-        <translation>Unknown</translation>
+        <translation>Tuntematon</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="85" />
         <source>Checked</source>
-        <translation>Checked</translation>
+        <translation>Tarkistettu</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="86" />
         <source>Category</source>
-        <translation>Category</translation>
+        <translation>Luokka</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="87" />
         <source>Contributors</source>
-        <translation>Contributors</translation>
+        <translation>Avustajat</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="88" />
         <source>No ratings</source>
-        <translation>No ratings</translation>
+        <translation>Ei arvioita</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="89" />
         <location filename="../qml/components/Labels.qml" line="107" />
         <source>Developer</source>
-        <translation>Developer</translation>
+        <translation>Kehittäjä</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="90" />
         <source>by %1</source>
-        <translation>by %1</translation>
+        <translation>tekijältä %1</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="93" />
         <source>rating</source>
-        <translation>rating</translation>
+        <translation>arvio</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="93" />
         <source>ratings</source>
-        <translation>ratings</translation>
+        <translation>arviota</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="97" />
         <source>app</source>
-        <translation>app</translation>
+        <translation>sovellus</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="97" />
         <source>apps</source>
-        <translation>apps</translation>
+        <translation>sovellusta</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="102" />
         <source>On the site since %1</source>
-        <translation>On the site since %1</translation>
+        <translation>Sivustolla %1 lähtien</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="106" />
         <source>User</source>
-        <translation>User</translation>
+        <translation>Käyttäjä</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="108" />
         <source>Administrator</source>
-        <translation>Administrator</translation>
+        <translation>Ylläpitäjä</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="118" />
         <source>Swipe to navigate</source>
-        <translation>Swipe to navigate</translation>
+        <translation>Pyyhkäise siirtyäksesi</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="119" />
         <source>You have seen all %1 apps</source>
-        <translation>You have seen all %1 apps</translation>
+        <translation>Olet nähnyt kaikki %1 sovellusta</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="121" />
         <source>Shuffle again</source>
-        <translation>Shuffle again</translation>
+        <translation>Sekoita uudelleen</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="122" />
         <source>Open search</source>
-        <translation>Open search</translation>
+        <translation>Avaa haku</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="125" />
@@ -348,142 +348,142 @@
     <message>
         <location filename="../qml/components/Labels.qml" line="130" />
         <source>Loading catalog…</source>
-        <translation>Loading catalog…</translation>
+        <translation>Ladataan luetteloa…</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="131" />
         <source>Loading details…</source>
-        <translation>Loading details…</translation>
+        <translation>Ladataan tietoja…</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="132" />
         <source>Loading developer…</source>
-        <translation>Loading developer…</translation>
+        <translation>Ladataan kehittäjää…</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="133" />
         <source>Retry</source>
-        <translation>Retry</translation>
+        <translation>Yritä uudelleen</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="134" />
         <source>Reset</source>
-        <translation>Reset</translation>
+        <translation>Palauta</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="136" />
         <source>Type to search or choose categories. Search covers names, developers, categories and the start of descriptions.</source>
-        <translation>Type to search or choose categories. Search covers names, developers, categories and the start of descriptions.</translation>
+        <translation>Kirjoita hakeaksesi tai valitse luokkia. Haku kattaa nimet, kehittäjät, luokat ja kuvausten alut.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="138" />
         <source>Nothing found</source>
-        <translation>Nothing found</translation>
+        <translation>Ei tuloksia</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="139" />
         <source>Try another query or clear the filters.</source>
-        <translation>Try another query or clear the filters.</translation>
+        <translation>Kokeile toista hakua tai tyhjennä suodattimet.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="140" />
         <source>The catalog is empty</source>
-        <translation>The catalog is empty</translation>
+        <translation>Luettelo on tyhjä</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="141" />
         <source>Pull down to refresh.</source>
-        <translation>Pull down to refresh.</translation>
+        <translation>Päivitä vetämällä alas.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="145" />
         <source>Could not read the catalog data.</source>
-        <translation>Could not read the catalog data.</translation>
+        <translation>Luettelon tietoja ei voitu lukea.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="146" />
         <source>No network connection.</source>
-        <translation>No network connection.</translation>
+        <translation>Ei verkkoyhteyttä.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="147" />
         <source>The server did not respond.</source>
-        <translation>The server did not respond.</translation>
+        <translation>Palvelin ei vastannut.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="148" />
         <source>The server returned an error.</source>
-        <translation>The server returned an error.</translation>
+        <translation>Palvelin palautti virheen.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="149" />
         <source>The response was empty.</source>
-        <translation>The response was empty.</translation>
+        <translation>Vastaus oli tyhjä.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="151" />
         <source>Something went wrong.</source>
-        <translation>Something went wrong.</translation>
+        <translation>Jotain meni pieleen.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="154" />
         <source>Could not open Harpoon. Is it installed?</source>
-        <translation>Could not open Harpoon. Is it installed?</translation>
+        <translation>Harpoonin avaaminen ei onnistunut. Onko se asennettu?</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="155" />
         <source>Could not open the link.</source>
-        <translation>Could not open the link.</translation>
+        <translation>Linkkiä ei voitu avata.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="157" />
         <source>The catalog does not expose a package name for this app. Open the packages section.</source>
-        <translation>The catalog does not expose a package name for this app. Open the packages section.</translation>
+        <translation>Luettelo ei tarjoa paketin nimeä tälle sovellukselle. Avaa Paketit-osio.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="163" />
         <source>Data source</source>
-        <translation>Data source</translation>
+        <translation>Tietolähde</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="165" />
         <source>Public catalog of Sailfish OS apps published outside the Jolla Store.</source>
-        <translation>Public catalog of Sailfish OS apps published outside the Jolla Store.</translation>
+        <translation>Julkinen luettelo Sailfish OS -sovelluksista, jotka on julkaistu Jolla Storen ulkopuolella.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="168" />
         <source>Search covers app names, developers, categories and the beginning of descriptions. Full descriptions are only loaded when a card is opened.</source>
-        <translation>Search covers app names, developers, categories and the beginning of descriptions. Full descriptions are only loaded when a card is opened.</translation>
+        <translation>Haku kattaa sovellusten nimet, kehittäjät, luokat ja kuvausten alut. Koko kuvaukset ladataan vasta, kun kortti avataan.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="171" />
         <source>App descriptions are shown in English, exactly as the catalog provides them.</source>
-        <translation>App descriptions are shown in English, exactly as the catalog provides them.</translation>
+        <translation>Sovellusten kuvaukset näytetään englanniksi sellaisina kuin luettelo tarjoaa ne.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="174" />
         <source>Installation is handled by Harpoon. The install button opens Harpoon with the repository pre-filled; it does not install anything silently.</source>
-        <translation>Installation is handled by Harpoon. The install button opens Harpoon with the repository pre-filled; it does not install anything silently.</translation>
+        <translation>Asennuksesta huolehtii Harpoon. Asenna-painike avaa Harpoonin valmiiksi täytetyllä repositoriolla; mitään ei asenneta huomaamatta.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
         <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>No telemetry, no accounts, no offline cache.</translation>
+        <translation>Ei telemetriaa, ei tilejä, ei offline-välimuistia.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
         <source>Thanks to the Harpoon Store and the Sailfish OS community.</source>
-        <translation>Thanks to the Harpoon Store and the Sailfish OS community.</translation>
+        <translation>Kiitos Harpoon Storelle ja Sailfish OS -yhteisölle.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="180" />
         <source>Version %1</source>
-        <translation>Version %1</translation>
+        <translation>Versio %1</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
-        <translation>License</translation>
+        <translation>Lisenssi</translation>
     </message>
 </context>
 </TS>

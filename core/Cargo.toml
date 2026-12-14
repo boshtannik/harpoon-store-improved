@@ -1,5 +1,5 @@
 [package]
-name = "commappstore-core"
+name = "harpoonstore-core"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -7,7 +7,7 @@ description = "Catalog parsing, home sections, search and release links — no Q
 publish = false
 
 [lib]
-name = "commappstore_core"
+name = "harpoonstore_core"
 path = "src/lib.rs"
 
 [dependencies]

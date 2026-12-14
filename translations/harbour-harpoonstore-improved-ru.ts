@@ -4,149 +4,149 @@
     <name>Labels</name>
     <message>
         <location filename="../qml/components/Labels.qml" line="15" />
-        <source>Community Apps</source>
-        <translation>Застосунки спільноти</translation>
+        <source>Harpoon Store Improved</source>
+        <translation>Harpoon Store Improved</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="17" />
-        <source>Discover community apps</source>
-        <translation>Відкривайте застосунки спільноти</translation>
+        <source>Harpoon Store — community applications</source>
+        <translation>Harpoon Store — приложения сообщества</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="18" />
         <source>for your Sailfish OS</source>
-        <translation>для вашої Sailfish OS</translation>
+        <translation>для вашей Sailfish OS</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="16" />
         <location filename="../qml/components/Labels.qml" line="162" />
         <source>About</source>
-        <translation>Про програму</translation>
+        <translation>О программе</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="17" />
         <source>Random explore</source>
-        <translation>Випадковий огляд</translation>
+        <translation>Случайный обзор</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="18" />
         <source>Search</source>
-        <translation>Пошук</translation>
+        <translation>Поиск</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="19" />
         <source>Search apps</source>
-        <translation>Пошук застосунків</translation>
+        <translation>Поиск приложений</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="20" />
         <source>Refresh</source>
-        <translation>Оновити</translation>
+        <translation>Обновить</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="21" />
         <source>Share</source>
-        <translation>Поділитися</translation>
+        <translation>Поделиться</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="22" />
         <source>Open repository</source>
-        <translation>Відкрити репозиторій</translation>
+        <translation>Открыть репозиторий</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="23" />
         <source>Publish new app</source>
-        <translation>Опублікувати застосунок</translation>
+        <translation>Опубликовать приложение</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="24" />
         <source>Open website</source>
-        <translation>Відкрити сайт</translation>
+        <translation>Открыть сайт</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="23" />
         <location filename="../qml/components/Labels.qml" line="24" />
         <source>All</source>
-        <translation>Усі</translation>
+        <translation>Все</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="28" />
         <location filename="../qml/components/Labels.qml" line="37" />
         <location filename="../qml/components/Labels.qml" line="42" />
         <source>New</source>
-        <translation>Нові</translation>
+        <translation>Новые</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="29" />
         <location filename="../qml/components/Labels.qml" line="38" />
         <source>Popular</source>
-        <translation>Популярні</translation>
+        <translation>Популярные</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="30" />
         <location filename="../qml/components/Labels.qml" line="39" />
         <source>Featured</source>
-        <translation>Рекомендовані</translation>
+        <translation>Рекомендуемые</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="36" />
         <source>Categories</source>
-        <translation>Категорії</translation>
+        <translation>Категории</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="40" />
         <source>By name</source>
-        <translation>За назвою</translation>
+        <translation>По алфавиту</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="49" />
         <source>General</source>
-        <translation>Загальні</translation>
+        <translation>Общие</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="50" />
         <source>Education</source>
-        <translation>Освіта</translation>
+        <translation>Образование</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="51" />
         <source>Entertainment</source>
-        <translation>Розваги</translation>
+        <translation>Развлечения</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="52" />
         <source>Games</source>
-        <translation>Ігри</translation>
+        <translation>Игры</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="53" />
         <source>Graphics</source>
-        <translation>Графіка</translation>
+        <translation>Графика</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="54" />
         <source>Maps</source>
-        <translation>Карти</translation>
+        <translation>Карты</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="55" />
         <source>Multimedia</source>
-        <translation>Мультимедіа</translation>
+        <translation>Мультимедиа</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="56" />
         <source>Network &amp; Communication</source>
-        <translation>Мережа та зв'язок</translation>
+        <translation>Сеть и связь</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="57" />
         <source>Office</source>
-        <translation>Офіс</translation>
+        <translation>Офис</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="58" />
         <source>Productivity</source>
-        <translation>Продуктивність</translation>
+        <translation>Продуктивность</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="59" />
@@ -156,189 +156,189 @@
     <message>
         <location filename="../qml/components/Labels.qml" line="60" />
         <source>Utilities</source>
-        <translation>Утиліти</translation>
+        <translation>Утилиты</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="61" />
         <location filename="../qml/components/Labels.qml" line="63" />
         <source>Other</source>
-        <translation>Інше</translation>
+        <translation>Другое</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="68" />
         <source>Install via Harpoon</source>
-        <translation>Встановити через Harpoon</translation>
+        <translation>Установить через Harpoon</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="70" />
         <source>Install</source>
-        <translation>Встановити</translation>
+        <translation>Установить</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="69" />
         <source>Opens Harpoon with the repository pre-filled.</source>
-        <translation>Відкриває Harpoon із уже заповненим репозиторієм.</translation>
+        <translation>Открывает Harpoon с уже заполненным репозиторием.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="70" />
         <source>Screenshots</source>
-        <translation>Знімки екрана</translation>
+        <translation>Скриншоты</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="71" />
         <source>Screenshot unavailable</source>
-        <translation>Знімок екрана недоступний</translation>
+        <translation>Скриншот недоступен</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="71" />
         <source>Releases</source>
-        <translation>Випуски</translation>
+        <translation>Релизы</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="72" />
         <source>Repository</source>
-        <translation>Репозиторій</translation>
+        <translation>Репозиторий</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="83" />
         <source>Application page</source>
-        <translation>Сторінка застосунку</translation>
+        <translation>Страница приложения</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="73" />
         <source>Packages</source>
-        <translation>Пакунки</translation>
+        <translation>Пакеты</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="75" />
         <source>Release or package links from the catalog. Installing through Harpoon is recommended.</source>
-        <translation>Посилання на випуски та пакунки з каталогу. Рекомендовано встановлювати через Harpoon.</translation>
+        <translation>Ссылки на релизы и пакеты из каталога. Рекомендуется устанавливать через Harpoon.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="77" />
         <source>Comments</source>
-        <translation>Коментарі</translation>
+        <translation>Комментарии</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="78" />
         <source>No comments yet.</source>
-        <translation>Коментарів ще немає.</translation>
+        <translation>Комментариев пока нет.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="79" />
         <source>More from this developer</source>
-        <translation>Інші застосунки цього розробника</translation>
+        <translation>Ещё от этого разработчика</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="80" />
         <source>No description.</source>
-        <translation>Немає опису.</translation>
+        <translation>Нет описания.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="81" />
         <source>Show more</source>
-        <translation>Показати більше</translation>
+        <translation>Показать полностью</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="82" />
         <source>Show less</source>
-        <translation>Показати менше</translation>
+        <translation>Свернуть</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="83" />
         <source>Version</source>
-        <translation>Версія</translation>
+        <translation>Версия</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="84" />
         <source>Unknown</source>
-        <translation>Невідомо</translation>
+        <translation>Неизвестно</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="85" />
         <source>Checked</source>
-        <translation>Перевірено</translation>
+        <translation>Проверено</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="86" />
         <source>Category</source>
-        <translation>Категорія</translation>
+        <translation>Категория</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="87" />
         <source>Contributors</source>
-        <translation>Учасники</translation>
+        <translation>Участники</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="88" />
         <source>No ratings</source>
-        <translation>Немає оцінок</translation>
+        <translation>Нет оценок</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="89" />
         <location filename="../qml/components/Labels.qml" line="107" />
         <source>Developer</source>
-        <translation>Розробник</translation>
+        <translation>Разработчик</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="90" />
         <source>by %1</source>
-        <translation>від %1</translation>
+        <translation>от %1</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="93" />
         <source>rating</source>
-        <translation>оцінка</translation>
+        <translation>оценка</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="93" />
         <source>ratings</source>
-        <translation>оцінок</translation>
+        <translation>оценок</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="97" />
         <source>app</source>
-        <translation>застосунок</translation>
+        <translation>приложение</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="97" />
         <source>apps</source>
-        <translation>застосунків</translation>
+        <translation>приложений</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="102" />
         <source>On the site since %1</source>
-        <translation>На сайті з %1</translation>
+        <translation>На сайте с %1</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="106" />
         <source>User</source>
-        <translation>Користувач</translation>
+        <translation>Пользователь</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="108" />
         <source>Administrator</source>
-        <translation>Адміністратор</translation>
+        <translation>Администратор</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="118" />
         <source>Swipe to navigate</source>
-        <translation>Проведіть пальцем, щоб перейти</translation>
+        <translation>Свайп для навигации</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="119" />
         <source>You have seen all %1 apps</source>
-        <translation>Ви переглянули всі застосунки: %1</translation>
+        <translation>Вы посмотрели все приложения: %1</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="121" />
         <source>Shuffle again</source>
-        <translation>Перемішати знову</translation>
+        <translation>Перемешать заново</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="122" />
         <source>Open search</source>
-        <translation>Відкрити пошук</translation>
+        <translation>Открыть поиск</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="125" />
@@ -348,142 +348,142 @@
     <message>
         <location filename="../qml/components/Labels.qml" line="130" />
         <source>Loading catalog…</source>
-        <translation>Завантаження каталогу…</translation>
+        <translation>Загружаем каталог…</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="131" />
         <source>Loading details…</source>
-        <translation>Завантаження подробиць…</translation>
+        <translation>Загружаем подробности…</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="132" />
         <source>Loading developer…</source>
-        <translation>Завантаження даних розробника…</translation>
+        <translation>Загружаем разработчика…</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="133" />
         <source>Retry</source>
-        <translation>Повторити</translation>
+        <translation>Повторить</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="134" />
         <source>Reset</source>
-        <translation>Скинути</translation>
+        <translation>Сбросить</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="136" />
         <source>Type to search or choose categories. Search covers names, developers, categories and the start of descriptions.</source>
-        <translation>Почніть вводити текст або виберіть категорії. Пошук охоплює назви, розробників, категорії та початок описів.</translation>
+        <translation>Начните вводить текст или выберите категории. Поиск охватывает названия, разработчиков, категории и начало описаний.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="138" />
         <source>Nothing found</source>
-        <translation>Нічого не знайдено</translation>
+        <translation>Ничего не найдено</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="139" />
         <source>Try another query or clear the filters.</source>
-        <translation>Спробуйте інший запит або скиньте фільтри.</translation>
+        <translation>Попробуйте другой запрос или сбросьте фильтры.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="140" />
         <source>The catalog is empty</source>
-        <translation>Каталог порожній</translation>
+        <translation>Каталог пуст</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="141" />
         <source>Pull down to refresh.</source>
-        <translation>Потягніть униз, щоб оновити.</translation>
+        <translation>Потяните вниз, чтобы обновить.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="145" />
         <source>Could not read the catalog data.</source>
-        <translation>Не вдалося прочитати дані каталогу.</translation>
+        <translation>Не удалось прочитать данные каталога.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="146" />
         <source>No network connection.</source>
-        <translation>Немає підключення до мережі.</translation>
+        <translation>Нет подключения к сети.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="147" />
         <source>The server did not respond.</source>
-        <translation>Сервер не відповів.</translation>
+        <translation>Сервер не ответил.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="148" />
         <source>The server returned an error.</source>
-        <translation>Сервер повернув помилку.</translation>
+        <translation>Сервер вернул ошибку.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="149" />
         <source>The response was empty.</source>
-        <translation>Відповідь була порожньою.</translation>
+        <translation>Пустой ответ.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="151" />
         <source>Something went wrong.</source>
-        <translation>Щось пішло не так.</translation>
+        <translation>Что-то пошло не так.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="154" />
         <source>Could not open Harpoon. Is it installed?</source>
-        <translation>Не вдалося відкрити Harpoon. Його встановлено?</translation>
+        <translation>Не удалось открыть Harpoon. Он установлен?</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="155" />
         <source>Could not open the link.</source>
-        <translation>Не вдалося відкрити посилання.</translation>
+        <translation>Не удалось открыть ссылку.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="157" />
         <source>The catalog does not expose a package name for this app. Open the packages section.</source>
-        <translation>Каталог не надає назви пакунка для цього застосунку. Відкрийте розділ «Пакунки».</translation>
+        <translation>В каталоге нет имени пакета для этого приложения. Откройте раздел «Пакеты».</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="163" />
         <source>Data source</source>
-        <translation>Джерело даних</translation>
+        <translation>Источник данных</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="165" />
         <source>Public catalog of Sailfish OS apps published outside the Jolla Store.</source>
-        <translation>Публічний каталог застосунків Sailfish OS, опублікованих поза Jolla Store.</translation>
+        <translation>Публичный каталог приложений Sailfish OS, опубликованных вне Jolla Store.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="168" />
         <source>Search covers app names, developers, categories and the beginning of descriptions. Full descriptions are only loaded when a card is opened.</source>
-        <translation>Пошук охоплює назви застосунків, розробників, категорії та початок описів. Повні описи завантажуються лише під час відкриття картки.</translation>
+        <translation>Поиск охватывает названия приложений, разработчиков, категории и начало описаний. Полные описания загружаются только при открытии карточки.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="171" />
         <source>App descriptions are shown in English, exactly as the catalog provides them.</source>
-        <translation>Описи застосунків показуються англійською, як їх надає каталог.</translation>
+        <translation>Описания приложений показываются на английском, как их отдаёт каталог.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="174" />
         <source>Installation is handled by Harpoon. The install button opens Harpoon with the repository pre-filled; it does not install anything silently.</source>
-        <translation>Встановленням займається Harpoon. Кнопка встановлення відкриває Harpoon із заповненим репозиторієм; нічого не встановлюється без відома користувача.</translation>
+        <translation>Установкой занимается Harpoon. Кнопка установки открывает Harpoon с заполненным репозиторием и ничего не устанавливает молча.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
         <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>Без телеметрії, облікових записів і офлайн-кешу.</translation>
+        <translation>Никакой телеметрии, аккаунтов и офлайн-кеша.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
         <source>Thanks to the Harpoon Store and the Sailfish OS community.</source>
-        <translation>Дякуємо Harpoon Store і спільноті Sailfish OS.</translation>
+        <translation>Спасибо Harpoon Store и сообществу Sailfish OS.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="180" />
         <source>Version %1</source>
-        <translation>Версія %1</translation>
+        <translation>Версия %1</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
-        <translation>Ліцензія</translation>
+        <translation>Лицензия</translation>
     </message>
 </context>
 </TS>

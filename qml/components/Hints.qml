@@ -19,7 +19,7 @@ Item {
     height: 0
 
     ConfigurationGroup {
-        path: "/apps/harbour-commappstore"
+        path: "/apps/harbour-harpoonstore-improved"
 
         ConfigurationValue {
             id: showValue

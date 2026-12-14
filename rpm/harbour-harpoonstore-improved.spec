@@ -1,9 +1,13 @@
-Name:       harbour-commappstore
-Summary:    Community app catalog for Sailfish OS
+Name:       harbour-harpoonstore-improved
+Summary:    Harpoon Store client for Sailfish OS
 Version:    1.1.0
-Release:    4
+Release:    7
 Group:      Qt/Qt
 License:    MIT
+URL:        https://github.com/boshtannik/harpoon-store-improved
+# Renamed from harbour-commappstore: replace the old package on upgrade.
+Obsoletes:  harbour-commappstore < %{version}-%{release}
+Provides:   harbour-commappstore = %{version}-%{release}
 Source0:    %{name}-%{version}.tar.bz2
 Requires:   sailfishsilica-qt5 >= 0.10.9
 Requires:   libsailfishapp
@@ -21,7 +25,7 @@ BuildRequires:  pkgconfig(sailfishapp)
 %global __strip /bin/true
 
 %description
-Native Sailfish OS client for the public Harpoon Store community catalog.
+Native Sailfish OS client for the public Harpoon Store catalog.
 Browse new, popular and top-rated apps, search by text and several categories
 at once, or swipe through a shuffled stack of all apps. Full descriptions,
 screenshots, packages and comments are loaded only when a card is opened.
@@ -34,8 +38,8 @@ cache.
 
 %build
 MODE="${MBUILD_MODE:-debug}"
-echo "harbour-commappstore: MBUILD_MODE=$MODE"
-export COMMAPPSTORE_BUILD_VERSION="%{version}-%{release}"
+echo "harbour-harpoonstore-improved: MBUILD_MODE=$MODE"
+export HARPOONSTORE_BUILD_VERSION="%{version}-%{release}"
 export QMAKE=/usr/lib64/qt5/bin/qmake
 export SB2_RUST_TARGET_TRIPLE=aarch64-unknown-linux-gnu
 export CC_aarch64_unknown_linux_gnu=aarch64-meego-linux-gnu-gcc
@@ -59,12 +63,12 @@ esac
 %install
 MODE="${MBUILD_MODE:-debug}"
 rm -rf %{buildroot}
-install -Dm 755 /home/mersdk/cargo-cache/cargo/$MODE/aarch64-unknown-linux-gnu/$MODE/harbour-commappstore -t %{buildroot}%{_bindir}
+install -Dm 755 /home/mersdk/cargo-cache/cargo/$MODE/aarch64-unknown-linux-gnu/$MODE/harbour-harpoonstore-improved -t %{buildroot}%{_bindir}
 for size in 86x86 108x108 128x128 172x172; do
-  install -Dm 644 icons/$size/harbour-commappstore.png \
-    %{buildroot}%{_datadir}/icons/hicolor/$size/apps/harbour-commappstore.png
+  install -Dm 644 icons/$size/harbour-harpoonstore-improved.png \
+    %{buildroot}%{_datadir}/icons/hicolor/$size/apps/harbour-harpoonstore-improved.png
 done
-install -Dm 644 harbour-commappstore.desktop -t %{buildroot}%{_datadir}/applications
+install -Dm 644 harbour-harpoonstore-improved.desktop -t %{buildroot}%{_datadir}/applications
 install -d %{buildroot}%{_datadir}/%{name}
 cp -r qml %{buildroot}%{_datadir}/%{name}/qml
 install -d %{buildroot}%{_datadir}/%{name}/translations
@@ -76,7 +80,7 @@ desktop-file-install --delete-original    \
 
 %check
 MODE="${MBUILD_MODE:-debug}"
-if nm -D /home/mersdk/cargo-cache/cargo/$MODE/aarch64-unknown-linux-gnu/$MODE/harbour-commappstore | grep " T main$" > /dev/null ; then
+if nm -D /home/mersdk/cargo-cache/cargo/$MODE/aarch64-unknown-linux-gnu/$MODE/harbour-harpoonstore-improved | grep " T main$" > /dev/null ; then
   echo "main symbol exists"
 else
   echo "main symbol is missing"
@@ -85,7 +89,7 @@ fi
 
 %files
 %defattr(-,root,root,-)
-%{_bindir}/harbour-commappstore
+%{_bindir}/harbour-harpoonstore-improved
 %{_datadir}/%{name}/qml
 %{_datadir}/%{name}/translations
 %{_datadir}/applications/%{name}.desktop
