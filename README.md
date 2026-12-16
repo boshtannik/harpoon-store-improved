@@ -55,6 +55,16 @@ The catalog is the public [Harpoon Store](https://harpoon-store.manisak.com/).
 Technical notes and build scripts live in the repository; this README is for
 people who just want to use the app.
 
+## Special thanks
+
+- **Lehtimaeki** — for creating Harpoon, which this whole app is built around.
+- **Laurent_C** — for providing the app icons used in this release.
+- **guillermoto** — for the fix that avoids a libhybris bug.
+- **manuel.sailfish** — for building the Harpoon Store registry and supporting it.
+- **Mister_Magister** — for being fine with just OpenRepos.
+- **Ahtisilli, Ropelius, manuel.sailfish, Unhallowed, chazaq, unmaintained, msobol, projectmoon, myjolla_ph** — for testing until the Jolla Phone 2026 binary was finally started.
+- And to the **Sailfish community** — for posting new apps into the store registry regularly, using this app, and keeping it alive (almost 100 installs per version).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
