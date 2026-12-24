@@ -87,6 +87,7 @@ QtObject {
     }
     function comments() { return qsTr("Comments") }
     function noComments() { return qsTr("No comments yet.") }
+    function allComments(count) { return qsTr("All comments (%1)").arg(count) }
     function moreFromDeveloper() { return qsTr("More from this developer") }
     function noDescription() { return qsTr("No description.") }
     function showMore() { return qsTr("Show more") }
@@ -184,11 +185,56 @@ QtObject {
     function aboutHarpoon() {
         return qsTr("Installation is handled by Harpoon. The install button opens Harpoon with the repository pre-filled; it does not install anything silently.")
     }
-    function aboutTelemetry() { return qsTr("No telemetry, no accounts, no offline cache.") }
+    function aboutTelemetry() { return qsTr("No telemetry and no offline cache. An account is only needed to comment or rate apps.") }
     function aboutThanks() {
         return qsTr("Thanks to the Harpoon Store and the Sailfish OS community.")
     }
     function aboutVersion(version) { return qsTr("Version %1").arg(version) }
     function aboutLicense() { return qsTr("License") }
     function aboutLicenseText() { return "MIT" }
+
+    // === Account / comments / ratings ====================================
+
+    function account() { return qsTr("Account") }
+    function signIn() { return qsTr("Sign in") }
+    function cancel() { return qsTr("Cancel") }
+    function register() { return qsTr("Register") }
+    function registerNewAccount() { return qsTr("Register new account") }
+    function confirmPassword() { return qsTr("Confirm password") }
+    function passwordMismatch() { return qsTr("Passwords do not match.") }
+    function signOut() { return qsTr("Sign out") }
+    function signedInAs(user) { return qsTr("Signed in as %1").arg(user) }
+    function accountIntro() {
+        return qsTr("Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.")
+    }
+    function username() { return qsTr("Username") }
+    function password() { return qsTr("Password") }
+    function credentialsRequired() { return qsTr("Enter your username and password.") }
+    function working() { return qsTr("Working…") }
+
+    function accountError(code, detail) {
+        switch (code) {
+        case "auth":
+            return qsTr("Invalid username or password.")
+        case "ratelimit":
+            return qsTr("Too many attempts. Try again later.")
+        case "network":
+        case "timeout":
+        case "parse":
+        case "empty":
+            return errorText(code)
+        case "http":
+            if (detail && detail.length > 0)
+                return qsTr("Server error: %1").arg(detail)
+            return errorText("http")
+        }
+        return detail && detail.length > 0 ? detail : errorText("")
+    }
+
+    function rateThisApp() { return qsTr("Rate this app") }
+    function ratingThanks(stars) { return qsTr("Thanks! You rated it %1/5.").arg(stars) }
+    function commentPlaceholder() { return qsTr("Write a comment…") }
+    function postComment() { return qsTr("Post comment") }
+    function signInToInteract() { return qsTr("Sign in to rate or comment.") }
+    function commentTooLong() { return qsTr("Comments can be up to 2000 characters.") }
 }

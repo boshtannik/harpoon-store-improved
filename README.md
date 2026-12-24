@@ -23,7 +23,7 @@ It is a client, not the store: the catalog lives at `harpoon-store.manisak.com`,
 
 ## Why it's convenient
 
-- Native Sailfish OS look and feel — no browser, no accounts, no telemetry.
+- Native Sailfish OS look and feel — no browser, no telemetry. An account is only needed to comment or rate apps.
 - The catalog stays out of the way: it loads over the network and is not stored offline.
 - Everything is in one place: browse, search, read, share and install.
 

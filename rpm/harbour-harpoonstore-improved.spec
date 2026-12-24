@@ -1,7 +1,7 @@
 Name:       harbour-harpoonstore-improved
 Summary:    Harpoon Store client for Sailfish OS
-Version:    1.1.0
-Release:    9
+Version:    1.2.0
+Release:    1
 Group:      Qt/Qt
 License:    MIT
 URL:        https://github.com/boshtannik/harpoon-store-improved

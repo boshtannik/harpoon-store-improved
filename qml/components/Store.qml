@@ -19,6 +19,7 @@ QtObject {
 
     property var _details: ({})
     property var _detailPending: ({})
+    property var _refreshAfterPending: ({})
     property var _developers: ({})
     property var _developerPending: ({})
     property var _lists: ({})
@@ -116,19 +117,45 @@ QtObject {
             var normalized = bridge.normalize_app_detail(text)
             if (!normalized || normalized.length === 0) {
                 detailFailed(id, "parse")
-                return
+            } else {
+                var data = JSON.parse(normalized)
+                _details[id] = data
+                detailReady(id, data)
             }
-            var data = JSON.parse(normalized)
-            _details[id] = data
-            detailReady(id, data)
+            if (_refreshAfterPending[id] === true) {
+                delete _refreshAfterPending[id]
+                loadDetail(id)
+            }
         }, function(code) {
             delete _detailPending[id]
             detailFailed(id, code)
+            if (_refreshAfterPending[id] === true) {
+                delete _refreshAfterPending[id]
+                loadDetail(id)
+            }
         })
     }
 
     function invalidateDetail(id) {
         delete _details[id]
+    }
+
+    // Re-fetch and publish a detail after a comment/rating mutation. If a
+    // detail request is already in flight, queue one reload for when it ends.
+    function refreshDetail(id) {
+        id = Number(id)
+        if (isNaN(id))
+            return
+        delete _details[id]
+        if (_detailPending[id]) {
+            var queued = {}
+            for (var key in _refreshAfterPending)
+                queued[key] = _refreshAfterPending[key]
+            queued[id] = true
+            _refreshAfterPending = queued
+            return
+        }
+        loadDetail(id)
     }
 
     // === Developer =======================================================

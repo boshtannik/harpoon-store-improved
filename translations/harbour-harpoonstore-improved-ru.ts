@@ -467,8 +467,8 @@
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
-        <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>Никакой телеметрии, аккаунтов и офлайн-кеша.</translation>
+        <source>No telemetry and no offline cache. An account is only needed to comment or rate apps.</source>
+        <translation>Без телеметрии и офлайн-кэша. Аккаунт нужен только для комментариев и оценок приложений.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
@@ -484,6 +484,102 @@
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
         <translation>Лицензия</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Аккаунт</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Войти</translation>
+    </message>
+    <message>
+        <source>Register</source>
+        <translation>Зарегистрироваться</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Выйти</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>Вы вошли как %1</translation>
+    </message>
+    <message>
+        <source>Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.</source>
+        <translation>Войдите, чтобы комментировать и оценивать приложения. Нет аккаунта? Нажмите «Зарегистрироваться» ниже — вход выполнится автоматически.</translation>
+    </message>
+    <message>
+        <source>Username</source>
+        <translation>Имя пользователя</translation>
+    </message>
+    <message>
+        <source>Password</source>
+        <translation>Пароль</translation>
+    </message>
+    <message>
+        <source>Enter your username and password.</source>
+        <translation>Введите имя пользователя и пароль.</translation>
+    </message>
+    <message>
+        <source>Working…</source>
+        <translation>Выполняется…</translation>
+    </message>
+    <message>
+        <source>Invalid username or password.</source>
+        <translation>Неверное имя пользователя или пароль.</translation>
+    </message>
+    <message>
+        <source>Too many attempts. Try again later.</source>
+        <translation>Слишком много попыток. Повторите позже.</translation>
+    </message>
+    <message>
+        <source>Server error: %1</source>
+        <translation>Ошибка сервера: %1</translation>
+    </message>
+    <message>
+        <source>Rate this app</source>
+        <translation>Оценить приложение</translation>
+    </message>
+    <message>
+        <source>Thanks! You rated it %1/5.</source>
+        <translation>Спасибо! Вы оценили его на %1/5.</translation>
+    </message>
+    <message>
+        <source>Write a comment…</source>
+        <translation>Напишите комментарий…</translation>
+    </message>
+    <message>
+        <source>Post comment</source>
+        <translation>Отправить комментарий</translation>
+    </message>
+    <message>
+        <source>Sign in to rate or comment.</source>
+        <translation>Войдите, чтобы оценивать и комментировать.</translation>
+    </message>
+    <message>
+        <source>Comments can be up to 2000 characters.</source>
+        <translation>Комментарий может быть до 2000 символов.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Отмена</translation>
+    </message>
+    <message>
+        <source>Register new account</source>
+        <translation>Зарегистрировать новый аккаунт</translation>
+    </message>
+    <message>
+        <source>Confirm password</source>
+        <translation>Повторите пароль</translation>
+    </message>
+    <message>
+        <source>Passwords do not match.</source>
+        <translation>Пароли не совпадают.</translation>
+    </message>
+    <message>
+        <source>All comments (%1)</source>
+        <translation>Все комментарии (%1)</translation>
     </message>
 </context>
 </TS>

@@ -18,6 +18,17 @@ Column {
     property string detailError: ""
     property bool expanded: false
 
+    // Comment composer + rating state. Pending values survive the Account
+    // page push and are submitted automatically when it returns signed in.
+    property string commentDraft: ""
+    property int ratingChoice: 0
+    property bool ratingBusy: false
+    property string ratingNotice: ""
+    property bool postingComment: false
+    property int pendingRating: 0
+    property string pendingComment: ""
+    property bool commentActive: false
+
     readonly property var info: detail !== null ? detail : (appData || ({}))
     // Some catalog screenshot URLs are stale and return 404. Keep them in the
     // list, but remember the failed ones and render an explicit error tile
@@ -34,6 +45,22 @@ Column {
     }
     readonly property var packages: info.packages || []
     readonly property var comments: info.comments || []
+    readonly property int commentPreviewCount: 3
+    // API returns newest first; show the conversation chronologically, oldest
+    // at the top and newest at the bottom.
+    readonly property var orderedComments: {
+        var source = comments || []
+        var out = []
+        for (var i = source.length - 1; i >= 0; --i)
+            out.push(source[i])
+        return out
+    }
+    readonly property var previewComments: {
+        var all = orderedComments
+        return all.length > commentPreviewCount
+               ? all.slice(all.length - commentPreviewCount)
+               : all
+    }
     readonly property var moreApps: info.more_from_developer || []
     readonly property var contributors: info.contributors || []
 
@@ -58,6 +85,8 @@ Column {
     signal appClicked(int id)
     signal screenshotClicked(var list, int index)
     signal errorOccurred(string message)
+    signal accountRequested()
+    signal commentsRequested(int appId)
 
     width: parent ? parent.width : 0
     spacing: 0
@@ -144,17 +173,128 @@ Column {
         screenshotClicked(list, index)
     }
 
+    function clearCommentDraft() {
+        root.commentDraft = ""
+        if (typeof commentField !== "undefined" && commentField)
+            commentField.text = ""
+    }
+
+    function submitRating(stars) {
+        if (!root.appData || root.appData.id === undefined || root.ratingBusy)
+            return
+        stars = Math.max(1, Math.min(5, Number(stars)))
+        if (!Account.loggedIn) {
+            var already = root.pendingRating > 0 || root.pendingComment.length > 0
+            root.pendingRating = stars
+            if (!already)
+                root.accountRequested()
+            return
+        }
+        root.pendingRating = 0
+        root.ratingBusy = true
+        Account.rate(root.appData.id, stars, function() {
+            root.ratingBusy = false
+            root.ratingChoice = stars
+            root.ratingNotice = Labels.ratingThanks(stars)
+            ratingNoticeTimer.restart()
+            Store.refreshDetail(root.appData.id)
+        }, function(code, detail) {
+            root.ratingBusy = false
+            if (code === "auth") {
+                root.pendingRating = stars
+                root.accountRequested()
+                return
+            }
+            root.errorOccurred(Labels.accountError(code, detail))
+        })
+    }
+
+    function submitComment() {
+        if (!commentField)
+            return
+        root.postComment(commentField.text)
+    }
+
+    function postComment(body) {
+        if (!root.appData || root.appData.id === undefined || root.postingComment)
+            return
+        var text = ("" + body).trim()
+        if (text.length === 0)
+            return
+        if (text.length > 2000) {
+            root.errorOccurred(Labels.commentTooLong())
+            return
+        }
+        if (!Account.loggedIn) {
+            var already = root.pendingRating > 0 || root.pendingComment.length > 0
+            root.pendingComment = text
+            if (!already)
+                root.accountRequested()
+            return
+        }
+        root.pendingComment = ""
+        root.postingComment = true
+        Account.comment(root.appData.id, text, function() {
+            root.postingComment = false
+            root.clearCommentDraft()
+            Store.refreshDetail(root.appData.id)
+        }, function(code, detail) {
+            root.postingComment = false
+            if (code === "auth") {
+                root.pendingComment = text
+                root.accountRequested()
+                return
+            }
+            root.errorOccurred(Labels.accountError(code, detail))
+        })
+    }
+
     onAppDataChanged: {
         detail = null
         detailLoaded = false
         detailError = ""
         expanded = false
         failedShots = ({})
+        ratingChoice = 0
+        ratingNotice = ""
+        ratingBusy = false
+        postingComment = false
+        pendingRating = 0
+        pendingComment = ""
+        root.clearCommentDraft()
         maybeLoadDetail()
     }
 
-    onActiveChanged: if (active) maybeLoadDetail()
+    onActiveChanged: {
+        if (!active) {
+            root.commentActive = false
+            return
+        }
+        maybeLoadDetail()
+        if (root.pendingRating > 0 || root.pendingComment.length > 0) {
+            if (Account.loggedIn) {
+                var stars = root.pendingRating
+                var body = root.pendingComment
+                root.pendingRating = 0
+                root.pendingComment = ""
+                if (stars > 0)
+                    root.submitRating(stars)
+                if (body.length > 0)
+                    root.postComment(body)
+            } else {
+                root.pendingRating = 0
+                root.pendingComment = ""
+            }
+        }
+    }
     Component.onCompleted: maybeLoadDetail()
+
+    Timer {
+        id: ratingNoticeTimer
+        interval: 4000
+        repeat: false
+        onTriggered: root.ratingNotice = ""
+    }
 
     Connections {
         target: Store
@@ -244,6 +384,7 @@ Column {
                         count: root.info.ratings || 0
                     }
                 }
+
             }
         }
     }
@@ -708,11 +849,71 @@ Column {
         }
     }
 
+    // === Rate this app ===================================================
+
+    Column {
+        width: root.width
+        spacing: Theme.paddingSmall
+
+        SectionHeaderRow {
+            width: parent.width
+            title: Labels.rateThisApp()
+            showAll: false
+        }
+
+        Row {
+            x: Theme.horizontalPageMargin
+            width: parent.width - 2 * Theme.horizontalPageMargin
+            spacing: Theme.paddingSmall
+
+            Repeater {
+                model: 5
+
+                Item {
+                    width: Theme.itemSizeSmall
+                    height: Theme.itemSizeSmall
+
+                    Icon {
+                        anchors.centerIn: parent
+                        source: "image://theme/icon-m-favorite"
+                        color: index < root.ratingChoice
+                               ? Theme.highlightColor : Theme.secondaryColor
+                        opacity: root.ratingChoice > 0
+                                 ? (index < root.ratingChoice ? 1.0 : 0.3)
+                                 : 0.65
+                    }
+
+                    MouseArea {
+                        anchors.fill: parent
+                        enabled: !root.ratingBusy
+                        onClicked: root.submitRating(index + 1)
+                    }
+                }
+            }
+
+            BusyIndicator {
+                anchors.verticalCenter: parent.verticalCenter
+                visible: root.ratingBusy
+                running: root.ratingBusy
+                size: BusyIndicatorSize.Small
+            }
+        }
+
+        Label {
+            x: Theme.horizontalPageMargin
+            width: parent.width - 2 * Theme.horizontalPageMargin
+            visible: root.ratingNotice.length > 0
+            text: root.ratingNotice
+            wrapMode: Text.Wrap
+            font.pixelSize: Theme.fontSizeExtraSmall
+            color: Theme.highlightColor
+        }
+    }
+
     // === Comments ========================================================
 
     Column {
         width: root.width
-        visible: root.comments.length > 0
         spacing: Theme.paddingSmall
 
         SectionHeaderRow {
@@ -721,8 +922,18 @@ Column {
             showAll: false
         }
 
+        Label {
+            x: Theme.horizontalPageMargin
+            width: parent.width - 2 * Theme.horizontalPageMargin
+            visible: root.comments.length === 0
+            text: Labels.noComments()
+            wrapMode: Text.Wrap
+            font.pixelSize: Theme.fontSizeSmall
+            color: Theme.secondaryColor
+        }
+
         Repeater {
-            model: root.comments
+            model: root.previewComments
 
             Item {
                 width: parent.width
@@ -762,6 +973,76 @@ Column {
                         font.pixelSize: Theme.fontSizeSmall
                     }
                 }
+            }
+        }
+
+        BackgroundItem {
+            width: parent.width
+            height: Theme.itemSizeSmall
+            visible: root.comments.length > root.previewComments.length
+            onClicked: root.commentsRequested(root.appData.id)
+
+            Label {
+                x: Theme.horizontalPageMargin
+                anchors.verticalCenter: parent.verticalCenter
+                text: Labels.allComments(root.comments.length)
+                font.pixelSize: Theme.fontSizeSmall
+                color: parent.highlighted ? Theme.highlightColor
+                                          : Theme.secondaryHighlightColor
+            }
+
+            Icon {
+                anchors {
+                    right: parent.right
+                    rightMargin: Theme.horizontalPageMargin
+                    verticalCenter: parent.verticalCenter
+                }
+                source: "image://theme/icon-m-next"
+                color: Theme.secondaryColor
+            }
+        }
+
+        Column {
+            x: Theme.horizontalPageMargin
+            width: parent.width - 2 * Theme.horizontalPageMargin
+            spacing: Theme.paddingSmall
+
+            Row {
+                width: parent.width
+                spacing: Theme.paddingMedium
+
+                TextArea {
+                    id: commentField
+                    width: parent.width - sendButton.width - parent.spacing
+                    height: Math.max(Theme.itemSizeMedium, implicitHeight)
+                    placeholderText: Labels.commentPlaceholder()
+                    text: root.commentDraft
+                    enabled: !root.postingComment
+                    onTextChanged: {
+                        if (root.commentDraft !== text)
+                            root.commentDraft = text
+                    }
+                    onActiveFocusChanged: root.commentActive = activeFocus
+                }
+
+                IconButton {
+                    id: sendButton
+                    anchors.verticalCenter: parent.verticalCenter
+                    icon.source: "image://theme/icon-m-send"
+                    icon.color: enabled ? Theme.highlightColor : Theme.secondaryColor
+                    enabled: !root.postingComment
+                             && commentField.text.trim().length > 0
+                    onClicked: root.submitComment()
+                }
+            }
+
+            Label {
+                width: parent.width
+                visible: !Account.loggedIn
+                text: Labels.signInToInteract()
+                wrapMode: Text.Wrap
+                font.pixelSize: Theme.fontSizeExtraSmall
+                color: Theme.secondaryColor
             }
         }
     }

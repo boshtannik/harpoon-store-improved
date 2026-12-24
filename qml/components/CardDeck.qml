@@ -24,6 +24,9 @@ Item {
     property bool showExplore: false
     property bool showInstall: true
     property bool hintsEnabled: true
+    // True while any card's comment field has the keyboard focus: the bottom
+    // swipe panel must get out of the way so the input/cursor stays usable.
+    property bool textInputActive: false
 
     // pageCount real cards plus, in Explore, one extra footer page. viewIndex is
     // the page currently on screen: 0..pageCount-1 are cards, pageCount is the
@@ -46,6 +49,8 @@ Item {
     readonly property bool canSwipe: maxViewIndex > 0
 
     signal developerRequested(string username)
+    signal accountRequested()
+    signal commentsRequested(int appId)
     signal categoryRequested(string slug)
     signal appRequested(int id)
     signal screenshotRequested(var list, int index)
@@ -183,8 +188,9 @@ Item {
         if (!_completed)
             return
         if (active) {
-            beginHints()
-            if (canSwipe)
+            if (!textInputActive)
+                beginHints()
+            if (canSwipe && !textInputActive)
                 swipeNavBar.settle()
         } else {
             hintStartTimer.stop()
@@ -192,6 +198,22 @@ Item {
             swipeNavBar.hideNow()
         }
     }
+
+    onTextInputActiveChanged: {
+        if (!_completed)
+            return
+        if (textInputActive) {
+            hintStartTimer.stop()
+            hints.cancel()
+            swipeNavBar.hideNow()
+        } else if (active) {
+            beginHints()
+            if (canSwipe)
+                swipeNavBar.settle()
+        }
+    }
+
+    onViewIndexChanged: textInputActive = false
 
     onAppsChanged: {
         if (!_completed)
@@ -348,6 +370,12 @@ Item {
                         onAppClicked: root.appRequested(id)
                         onScreenshotClicked: root.screenshotRequested(list, index)
                         onErrorOccurred: root.errorOccurred(message)
+                        onAccountRequested: root.accountRequested()
+                        onCommentsRequested: root.commentsRequested(appId)
+                        onCommentActiveChanged: {
+                            if (delegateItem.currentItem)
+                                root.textInputActive = commentActive
+                        }
                     }
                 }
 
@@ -386,7 +414,8 @@ Item {
             right: parent.right
             bottom: parent.bottom
         }
-        enabled: root.canSwipe
+        enabled: root.canSwipe && !root.textInputActive
+        visible: !root.textInputActive
         onPreviousRequested: {
             root._swipePaged = true
             root.moveTo(root.viewIndex - 1)
@@ -422,7 +451,7 @@ Item {
             bottom: parent.bottom
         }
         text: Labels.cardNavHint()
-        available: root.canSwipe
+        available: root.canSwipe && !root.textInputActive
         z: 20
     }
 
@@ -430,7 +459,7 @@ Item {
         id: hints
 
         anchors.fill: parent
-        active: root.active && root.hintsEnabled && root.canSwipe
+        active: root.active && root.hintsEnabled && root.canSwipe && !root.textInputActive
         canSwipe: root.canSwipe
         z: 100
 

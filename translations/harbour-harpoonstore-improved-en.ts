@@ -467,8 +467,8 @@
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
-        <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>No telemetry, no accounts, no offline cache.</translation>
+        <source>No telemetry and no offline cache. An account is only needed to comment or rate apps.</source>
+        <translation>No telemetry and no offline cache. An account is only needed to comment or rate apps.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
@@ -484,6 +484,102 @@
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
         <translation>License</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Account</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Sign in</translation>
+    </message>
+    <message>
+        <source>Register</source>
+        <translation>Register</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Sign out</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>Signed in as %1</translation>
+    </message>
+    <message>
+        <source>Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.</source>
+        <translation>Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.</translation>
+    </message>
+    <message>
+        <source>Username</source>
+        <translation>Username</translation>
+    </message>
+    <message>
+        <source>Password</source>
+        <translation>Password</translation>
+    </message>
+    <message>
+        <source>Enter your username and password.</source>
+        <translation>Enter your username and password.</translation>
+    </message>
+    <message>
+        <source>Working…</source>
+        <translation>Working…</translation>
+    </message>
+    <message>
+        <source>Invalid username or password.</source>
+        <translation>Invalid username or password.</translation>
+    </message>
+    <message>
+        <source>Too many attempts. Try again later.</source>
+        <translation>Too many attempts. Try again later.</translation>
+    </message>
+    <message>
+        <source>Server error: %1</source>
+        <translation>Server error: %1</translation>
+    </message>
+    <message>
+        <source>Rate this app</source>
+        <translation>Rate this app</translation>
+    </message>
+    <message>
+        <source>Thanks! You rated it %1/5.</source>
+        <translation>Thanks! You rated it %1/5.</translation>
+    </message>
+    <message>
+        <source>Write a comment…</source>
+        <translation>Write a comment…</translation>
+    </message>
+    <message>
+        <source>Post comment</source>
+        <translation>Post comment</translation>
+    </message>
+    <message>
+        <source>Sign in to rate or comment.</source>
+        <translation>Sign in to rate or comment.</translation>
+    </message>
+    <message>
+        <source>Comments can be up to 2000 characters.</source>
+        <translation>Comments can be up to 2000 characters.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <source>Register new account</source>
+        <translation>Register new account</translation>
+    </message>
+    <message>
+        <source>Confirm password</source>
+        <translation>Confirm password</translation>
+    </message>
+    <message>
+        <source>Passwords do not match.</source>
+        <translation>Passwords do not match.</translation>
+    </message>
+    <message>
+        <source>All comments (%1)</source>
+        <translation>All comments (%1)</translation>
     </message>
 </context>
 </TS>

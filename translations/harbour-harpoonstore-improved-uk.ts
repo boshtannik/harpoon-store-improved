@@ -467,8 +467,8 @@
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
-        <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>Без телеметрії, облікових записів і офлайн-кешу.</translation>
+        <source>No telemetry and no offline cache. An account is only needed to comment or rate apps.</source>
+        <translation>Без телеметрії та офлайн-кешу. Акаунт потрібен лише для коментарів і оцінок застосунків.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
@@ -484,6 +484,102 @@
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
         <translation>Ліцензія</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Акаунт</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Увійти</translation>
+    </message>
+    <message>
+        <source>Register</source>
+        <translation>Зареєструватися</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Вийти</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>Ви увійшли як %1</translation>
+    </message>
+    <message>
+        <source>Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.</source>
+        <translation>Увійдіть, щоб коментувати та оцінювати застосунки. Немає акаунта? Натисніть «Зареєструватися» нижче — вхід виконається автоматично.</translation>
+    </message>
+    <message>
+        <source>Username</source>
+        <translation>Ім'я користувача</translation>
+    </message>
+    <message>
+        <source>Password</source>
+        <translation>Пароль</translation>
+    </message>
+    <message>
+        <source>Enter your username and password.</source>
+        <translation>Введіть ім'я користувача та пароль.</translation>
+    </message>
+    <message>
+        <source>Working…</source>
+        <translation>Виконується…</translation>
+    </message>
+    <message>
+        <source>Invalid username or password.</source>
+        <translation>Неправильне ім'я користувача або пароль.</translation>
+    </message>
+    <message>
+        <source>Too many attempts. Try again later.</source>
+        <translation>Занадто багато спроб. Спробуйте пізніше.</translation>
+    </message>
+    <message>
+        <source>Server error: %1</source>
+        <translation>Помилка сервера: %1</translation>
+    </message>
+    <message>
+        <source>Rate this app</source>
+        <translation>Оцінити застосунок</translation>
+    </message>
+    <message>
+        <source>Thanks! You rated it %1/5.</source>
+        <translation>Дякуємо! Ви оцінили його на %1/5.</translation>
+    </message>
+    <message>
+        <source>Write a comment…</source>
+        <translation>Напишіть коментар…</translation>
+    </message>
+    <message>
+        <source>Post comment</source>
+        <translation>Надіслати коментар</translation>
+    </message>
+    <message>
+        <source>Sign in to rate or comment.</source>
+        <translation>Увійдіть, щоб оцінювати та коментувати.</translation>
+    </message>
+    <message>
+        <source>Comments can be up to 2000 characters.</source>
+        <translation>Коментар може містити до 2000 символів.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Скасувати</translation>
+    </message>
+    <message>
+        <source>Register new account</source>
+        <translation>Зареєструвати новий акаунт</translation>
+    </message>
+    <message>
+        <source>Confirm password</source>
+        <translation>Повторіть пароль</translation>
+    </message>
+    <message>
+        <source>Passwords do not match.</source>
+        <translation>Паролі не збігаються.</translation>
+    </message>
+    <message>
+        <source>All comments (%1)</source>
+        <translation>Усі коментарі (%1)</translation>
     </message>
 </context>
 </TS>

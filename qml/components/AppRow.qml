@@ -52,7 +52,7 @@ Item {
         y: Theme.paddingSmall
         width: Math.max(0, root.width - 2 * Theme.horizontalPageMargin)
         height: content.height + 2 * Theme.paddingMedium
-        radius: Theme.paddingLarge
+        radius: Theme.paddingMedium
         color: cardMouse.pressed
                ? Theme.rgba(Theme.highlightBackgroundColor,
                             Theme.highlightBackgroundOpacity)
@@ -94,36 +94,13 @@ Item {
                 width: Math.max(0, content.width - icon.width - content.spacing)
                 spacing: Theme.paddingSmall
 
-                Row {
+                Label {
                     width: parent.width
-                    spacing: Theme.paddingSmall
-
-                    Label {
-                        id: nameLabel
-
-                        width: Math.max(0, parent.width
-                                        - (authorLabel.visible ? authorLabel.width + parent.spacing : 0))
-                        text: root.appData.name || ""
-                        font.pixelSize: Theme.fontSizeMedium
-                        maximumLineCount: 1
-                        wrapMode: Text.NoWrap
-                        truncationMode: TruncationMode.Fade
-                    }
-
-                    Label {
-                        id: authorLabel
-
-                        visible: root.appData.owner && root.appData.owner.length > 0
-                        text: root.appData.owner ? Labels.by(root.appData.owner) : ""
-                        width: Math.min(implicitWidth, Math.round(parent.width * 0.45))
-                        color: Theme.secondaryColor
-                        font.pixelSize: Theme.fontSizeExtraSmall
-                        anchors.verticalCenter: nameLabel.verticalCenter
-                        horizontalAlignment: Text.AlignRight
-                        maximumLineCount: 1
-                        wrapMode: Text.NoWrap
-                        truncationMode: TruncationMode.Fade
-                    }
+                    text: root.appData.name || ""
+                    font.pixelSize: Theme.fontSizeMedium
+                    maximumLineCount: 1
+                    wrapMode: Text.NoWrap
+                    truncationMode: TruncationMode.Fade
                 }
 
                 Label {
@@ -152,6 +129,15 @@ Item {
 
                         Label {
                             width: parent.width
+                            visible: root.appData.owner && root.appData.owner.length > 0
+                            text: root.appData.owner ? Labels.by(root.appData.owner) : ""
+                            color: Theme.secondaryColor
+                            font.pixelSize: Theme.fontSizeExtraSmall
+                            truncationMode: TruncationMode.Fade
+                        }
+
+                        Label {
+                            width: parent.width
                             text: Labels.categoryName(root.appData.cat_slug,
                                                       root.appData.category)
                             visible: text.length > 0
@@ -169,35 +155,14 @@ Item {
                         }
                     }
 
-                    Rectangle {
+                    Button {
                         id: installButton
 
                         anchors.verticalCenter: parent.verticalCenter
                         visible: root.installLink.length > 0
-                        radius: height / 2
-                        color: installMouse.pressed
-                               ? Theme.rgba(Theme.highlightBackgroundColor, Theme.highlightBackgroundOpacity)
-                               : Theme.rgba(Theme.highlightColor, 0.18)
-                        border.width: 1
-                        border.color: Theme.rgba(Theme.highlightColor, 0.25)
-                        width: installLabel.implicitWidth + 2 * Theme.paddingLarge
-                        height: Theme.itemSizeExtraSmall
-
-                        Label {
-                            id: installLabel
-
-                            anchors.centerIn: parent
-                            text: Labels.installShort()
-                            font.pixelSize: Theme.fontSizeSmall
-                            color: installMouse.pressed ? Theme.highlightColor : Theme.primaryColor
-                        }
-
-                        MouseArea {
-                            id: installMouse
-
-                            anchors.fill: parent
-                            onClicked: root.openInstall()
-                        }
+                        text: Labels.installShort()
+                        preferredWidth: Theme.buttonWidthExtraSmall
+                        onClicked: root.openInstall()
                     }
                 }
             }

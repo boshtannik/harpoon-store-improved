@@ -61,6 +61,9 @@ Page {
                                               { screenshots: list, currentIndex: index })
         onErrorOccurred: banner.show(message)
         onAboutRequested: pageStack.push(Qt.resolvedUrl("AboutPage.qml"))
+        onAccountRequested: pageStack.push(Qt.resolvedUrl("AccountPage.qml"))
+        onCommentsRequested: pageStack.push(Qt.resolvedUrl("CommentsPage.qml"),
+                                            { appId: appId })
         onSearchRequested: Navigation.toSearch(pageStack)
         onInstallRequested: {
             if (deck.currentCard)

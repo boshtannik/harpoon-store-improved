@@ -17,6 +17,7 @@ Item {
     id: root
 
     signal aboutRequested()
+    signal accountRequested()
     signal exploreRequested()
     signal searchRequested()
     signal sortRequested(string key)
@@ -31,7 +32,7 @@ Item {
     property bool active: true
     property var highlights: []
     property var categoryColumns: []
-    readonly property int highlightCount: 12
+    readonly property int highlightCount: 18
     readonly property int featuredCount: 24
     // Popular/New are vertical rows: these set how long Home is. Silica only
     // mounts its standard quick scroll for lists taller than 3.5 screens, so
@@ -452,12 +453,12 @@ Item {
         }
 
         AppMenu {
-            showRefresh: true
+            showAccount: true
 
             onAboutRequested: root.aboutRequested()
+            onAccountRequested: root.accountRequested()
             onExploreRequested: root.exploreRequested()
             onSearchRequested: root.searchRequested()
-            onRefreshRequested: Store.loadCatalog(true)
         }
     }
 

@@ -467,8 +467,8 @@
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
-        <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>Nessuna telemetria, nessun account, nessuna cache offline.</translation>
+        <source>No telemetry and no offline cache. An account is only needed to comment or rate apps.</source>
+        <translation>Nessuna telemetria e nessuna cache offline. Un account serve solo per commentare o valutare le app.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
@@ -484,6 +484,102 @@
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
         <translation>Licenza</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Account</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Accedi</translation>
+    </message>
+    <message>
+        <source>Register</source>
+        <translation>Registrati</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Esci</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>Connesso come %1</translation>
+    </message>
+    <message>
+        <source>Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.</source>
+        <translation>Accedi per commentare e valutare le app. Non hai un account? Usa Registrati qui sotto: l'accesso verrà eseguito automaticamente.</translation>
+    </message>
+    <message>
+        <source>Username</source>
+        <translation>Nome utente</translation>
+    </message>
+    <message>
+        <source>Password</source>
+        <translation>Password</translation>
+    </message>
+    <message>
+        <source>Enter your username and password.</source>
+        <translation>Inserisci nome utente e password.</translation>
+    </message>
+    <message>
+        <source>Working…</source>
+        <translation>Attendere…</translation>
+    </message>
+    <message>
+        <source>Invalid username or password.</source>
+        <translation>Nome utente o password non validi.</translation>
+    </message>
+    <message>
+        <source>Too many attempts. Try again later.</source>
+        <translation>Troppi tentativi. Riprova più tardi.</translation>
+    </message>
+    <message>
+        <source>Server error: %1</source>
+        <translation>Errore del server: %1</translation>
+    </message>
+    <message>
+        <source>Rate this app</source>
+        <translation>Valuta questa app</translation>
+    </message>
+    <message>
+        <source>Thanks! You rated it %1/5.</source>
+        <translation>Grazie! L'hai valutata %1/5.</translation>
+    </message>
+    <message>
+        <source>Write a comment…</source>
+        <translation>Scrivi un commento…</translation>
+    </message>
+    <message>
+        <source>Post comment</source>
+        <translation>Pubblica commento</translation>
+    </message>
+    <message>
+        <source>Sign in to rate or comment.</source>
+        <translation>Accedi per valutare o commentare.</translation>
+    </message>
+    <message>
+        <source>Comments can be up to 2000 characters.</source>
+        <translation>I commenti possono contenere fino a 2000 caratteri.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annulla</translation>
+    </message>
+    <message>
+        <source>Register new account</source>
+        <translation>Registra un nuovo account</translation>
+    </message>
+    <message>
+        <source>Confirm password</source>
+        <translation>Conferma password</translation>
+    </message>
+    <message>
+        <source>Passwords do not match.</source>
+        <translation>Le password non coincidono.</translation>
+    </message>
+    <message>
+        <source>All comments (%1)</source>
+        <translation>Tutti i commenti (%1)</translation>
     </message>
 </context>
 </TS>

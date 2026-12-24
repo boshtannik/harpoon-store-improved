@@ -467,8 +467,8 @@
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
-        <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>Ei telemetriaa, ei tilejä, ei offline-välimuistia.</translation>
+        <source>No telemetry and no offline cache. An account is only needed to comment or rate apps.</source>
+        <translation>Ei telemetriaa eikä offline-välimuistia. Tiliä tarvitaan vain sovellusten kommentointiin ja arviointiin.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
@@ -484,6 +484,102 @@
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
         <translation>Lisenssi</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Tili</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Kirjaudu sisään</translation>
+    </message>
+    <message>
+        <source>Register</source>
+        <translation>Rekisteröidy</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Kirjaudu ulos</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>Kirjautuneena: %1</translation>
+    </message>
+    <message>
+        <source>Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.</source>
+        <translation>Kirjaudu sisään kommentoidaksesi ja arvioidaksesi sovelluksia. Eikö sinulla ole tiliä? Käytä Rekisteröidy-painiketta alla — kirjaudut automaattisesti sisään.</translation>
+    </message>
+    <message>
+        <source>Username</source>
+        <translation>Käyttäjätunnus</translation>
+    </message>
+    <message>
+        <source>Password</source>
+        <translation>Salasana</translation>
+    </message>
+    <message>
+        <source>Enter your username and password.</source>
+        <translation>Anna käyttäjätunnus ja salasana.</translation>
+    </message>
+    <message>
+        <source>Working…</source>
+        <translation>Odota…</translation>
+    </message>
+    <message>
+        <source>Invalid username or password.</source>
+        <translation>Virheellinen käyttäjätunnus tai salasana.</translation>
+    </message>
+    <message>
+        <source>Too many attempts. Try again later.</source>
+        <translation>Liian monta yritystä. Yritä myöhemmin uudelleen.</translation>
+    </message>
+    <message>
+        <source>Server error: %1</source>
+        <translation>Palvelinvirhe: %1</translation>
+    </message>
+    <message>
+        <source>Rate this app</source>
+        <translation>Arvioi tämä sovellus</translation>
+    </message>
+    <message>
+        <source>Thanks! You rated it %1/5.</source>
+        <translation>Kiitos! Annoit arvioksi %1/5.</translation>
+    </message>
+    <message>
+        <source>Write a comment…</source>
+        <translation>Kirjoita kommentti…</translation>
+    </message>
+    <message>
+        <source>Post comment</source>
+        <translation>Lähetä kommentti</translation>
+    </message>
+    <message>
+        <source>Sign in to rate or comment.</source>
+        <translation>Kirjaudu sisään arvioidaksesi tai kommentoidaksesi.</translation>
+    </message>
+    <message>
+        <source>Comments can be up to 2000 characters.</source>
+        <translation>Kommentti voi olla enintään 2000 merkkiä.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Peruuta</translation>
+    </message>
+    <message>
+        <source>Register new account</source>
+        <translation>Rekisteröi uusi tili</translation>
+    </message>
+    <message>
+        <source>Confirm password</source>
+        <translation>Vahvista salasana</translation>
+    </message>
+    <message>
+        <source>Passwords do not match.</source>
+        <translation>Salasanat eivät täsmää.</translation>
+    </message>
+    <message>
+        <source>All comments (%1)</source>
+        <translation>Kaikki kommentit (%1)</translation>
     </message>
 </context>
 </TS>

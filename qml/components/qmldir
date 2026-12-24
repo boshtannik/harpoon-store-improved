@@ -1,5 +1,6 @@
 singleton Labels 1.0 Labels.qml
 singleton Store 1.0 Store.qml
+singleton Account 1.0 Account.qml
 singleton Hints 1.0 Hints.qml
 AppCard 1.0 AppCard.qml
 AppMenu 1.0 AppMenu.qml

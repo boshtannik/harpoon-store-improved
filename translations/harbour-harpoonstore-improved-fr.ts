@@ -467,8 +467,8 @@
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="176" />
-        <source>No telemetry, no accounts, no offline cache.</source>
-        <translation>Aucune télémétrie, aucun compte, aucun cache hors ligne.</translation>
+        <source>No telemetry and no offline cache. An account is only needed to comment or rate apps.</source>
+        <translation>Aucune télémétrie ni cache hors ligne. Un compte est uniquement nécessaire pour commenter ou noter des applications.</translation>
     </message>
     <message>
         <location filename="../qml/components/Labels.qml" line="178" />
@@ -484,6 +484,102 @@
         <location filename="../qml/components/Labels.qml" line="181" />
         <source>License</source>
         <translation>Licence</translation>
+    </message>
+    <message>
+        <source>Account</source>
+        <translation>Compte</translation>
+    </message>
+    <message>
+        <source>Sign in</source>
+        <translation>Se connecter</translation>
+    </message>
+    <message>
+        <source>Register</source>
+        <translation>S'inscrire</translation>
+    </message>
+    <message>
+        <source>Sign out</source>
+        <translation>Se déconnecter</translation>
+    </message>
+    <message>
+        <source>Signed in as %1</source>
+        <translation>Connecté en tant que %1</translation>
+    </message>
+    <message>
+        <source>Sign in to comment on and rate apps. No account yet? Use Register below — it signs you in automatically.</source>
+        <translation>Connectez-vous pour commenter et noter les applications. Pas encore de compte ? Utilisez S'inscrire ci-dessous — la connexion se fera automatiquement.</translation>
+    </message>
+    <message>
+        <source>Username</source>
+        <translation>Nom d'utilisateur</translation>
+    </message>
+    <message>
+        <source>Password</source>
+        <translation>Mot de passe</translation>
+    </message>
+    <message>
+        <source>Enter your username and password.</source>
+        <translation>Saisissez votre nom d'utilisateur et votre mot de passe.</translation>
+    </message>
+    <message>
+        <source>Working…</source>
+        <translation>Patientez…</translation>
+    </message>
+    <message>
+        <source>Invalid username or password.</source>
+        <translation>Nom d'utilisateur ou mot de passe incorrect.</translation>
+    </message>
+    <message>
+        <source>Too many attempts. Try again later.</source>
+        <translation>Trop de tentatives. Réessayez plus tard.</translation>
+    </message>
+    <message>
+        <source>Server error: %1</source>
+        <translation>Erreur serveur : %1</translation>
+    </message>
+    <message>
+        <source>Rate this app</source>
+        <translation>Noter cette application</translation>
+    </message>
+    <message>
+        <source>Thanks! You rated it %1/5.</source>
+        <translation>Merci ! Vous l'avez notée %1/5.</translation>
+    </message>
+    <message>
+        <source>Write a comment…</source>
+        <translation>Écrire un commentaire…</translation>
+    </message>
+    <message>
+        <source>Post comment</source>
+        <translation>Publier le commentaire</translation>
+    </message>
+    <message>
+        <source>Sign in to rate or comment.</source>
+        <translation>Connectez-vous pour noter ou commenter.</translation>
+    </message>
+    <message>
+        <source>Comments can be up to 2000 characters.</source>
+        <translation>Un commentaire peut contenir jusqu'à 2000 caractères.</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuler</translation>
+    </message>
+    <message>
+        <source>Register new account</source>
+        <translation>Créer un nouveau compte</translation>
+    </message>
+    <message>
+        <source>Confirm password</source>
+        <translation>Confirmer le mot de passe</translation>
+    </message>
+    <message>
+        <source>Passwords do not match.</source>
+        <translation>Les mots de passe ne correspondent pas.</translation>
+    </message>
+    <message>
+        <source>All comments (%1)</source>
+        <translation>Tous les commentaires (%1)</translation>
     </message>
 </context>
 </TS>

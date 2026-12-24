@@ -195,14 +195,6 @@ Page {
             }
         }
 
-        AppMenu {
-            showAbout: false
-            showSearch: false
-
-            onAboutRequested: pageStack.push(Qt.resolvedUrl("AboutPage.qml"))
-            onExploreRequested: Navigation.toExplore(pageStack,
-                                                     Qt.resolvedUrl("ExplorePage.qml"))
-        }
     }
 
     StatusView {

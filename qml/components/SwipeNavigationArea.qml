@@ -12,6 +12,8 @@ Item {
     signal nextRequested()
     signal pressed()
     signal released()
+    // Short tap without a horizontal swipe. x is relative to the strip.
+    signal tapped(real x)
 
     property real swipeThreshold: Theme.itemSizeSmall * 0.6
     property real _startX: 0
@@ -50,6 +52,9 @@ Item {
                         root.previousRequested()
                     else
                         root.nextRequested()
+                } else if (Math.abs(dx) <= root.swipeThreshold
+                           && Math.abs(dy) <= root.swipeThreshold) {
+                    root.tapped(mouse.x)
                 }
             }
             root.released()

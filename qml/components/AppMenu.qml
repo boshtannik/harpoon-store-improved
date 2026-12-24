@@ -10,6 +10,7 @@ PullDownMenu {
     id: menu
 
     property bool showAbout: true
+    property bool showAccount: false
     property bool showRefresh: false
     property bool showShare: false
     property bool showInstall: false
@@ -17,6 +18,7 @@ PullDownMenu {
     property bool showSearch: true
 
     signal aboutRequested()
+    signal accountRequested()
     signal exploreRequested()
     signal searchRequested()
     signal refreshRequested()
@@ -27,6 +29,12 @@ PullDownMenu {
         visible: menu.showAbout
         text: Labels.about()
         onClicked: menu.aboutRequested()
+    }
+
+    MenuItem {
+        visible: menu.showAccount
+        text: Labels.account()
+        onClicked: menu.accountRequested()
     }
 
     MenuItem {

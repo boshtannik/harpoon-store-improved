@@ -74,6 +74,10 @@ Page {
         pageStack.push(Qt.resolvedUrl("AboutPage.qml"))
     }
 
+    function openAccount() {
+        pageStack.push(Qt.resolvedUrl("AccountPage.qml"))
+    }
+
     AppsMode {
         id: appsMode
 
@@ -81,6 +85,7 @@ Page {
         active: page.status === PageStatus.Active
 
         onAboutRequested: page.openAbout()
+        onAccountRequested: page.openAccount()
         onExploreRequested: page.openExplore()
         onSearchRequested: page.openSearch("")
         onSortRequested: page.openList(key)
